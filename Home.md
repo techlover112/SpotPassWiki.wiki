@@ -26,6 +26,6 @@ We really don't know. The Wii U Menu, ECO Process (Standby Mode), and Notificati
 Each payload is encrypted with a 16-bit AES key. Wii U payloads are also encrypted with a 64-bit HMAC key. All of these keys can be dumped from their respective consoles.
 
 ## AI Disclaimer
-AI was heavily used in discovering the information found in this wiki. However rest assured that everything has been manually confirmed to a reasonable extent prior to being published in this wiki. In addition, all pages were written manually (no AI copy-paste, with the partial exception of example payloads -- though those were also manually vetted).
+AI was heavily used in discovering the information found in this wiki. However rest assured that everything has been manually confirmed to a reasonable extent prior to being published in this wiki. In addition, all pages were written manually (no AI copy-paste, with the partial exception of example payloads -- though those are also manually vetted).
 
-[Next Page](./About SpotPass)
+[Next Page](../About-SpotPass)
