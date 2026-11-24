@@ -1,2 +1,3 @@
 - **[About This Repo](.)**
 - **[About SpotPass](./About-SpotPass)**
+- **[About the BOSS Replacement Server](./About-the-BOSS-Replacement-Server)**
