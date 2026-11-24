@@ -3,7 +3,7 @@
 >However, consoles connected to the internet prior to April 9, 2024 may still have local copies of some data.
 >Access to this data is _extremely_ beneficial to developers such as myself attempting to preserve this service.
 >If your console was connected to the internet before April 9, please retrieve your console's `/storage_mlc/boss` folder and send me a copy via Discord (username techlover112, you can find me in the [Brewtendo](https://discord.gg/brewtendo) server).
->All of the received raw data will be published [here](../Payloads) eventually, and major contributors will be listed in this wiki's Credits.
+>All of the received raw data will be published [here](../tree/main/Payloads) eventually, and major contributors will be listed in this wiki's Credits.
 >The only sensitive info is in the .db files, I will redact these before publication but if you are concerned you can delete them before sending the folder.
 >Thanks!
 
