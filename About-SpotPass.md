@@ -1,1 +1,1 @@
-Coming soon!
+## Nintendo's Version
