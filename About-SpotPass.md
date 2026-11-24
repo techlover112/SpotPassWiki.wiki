@@ -134,4 +134,4 @@ You can see two files (Notifications, actually) available for download for the `
 ## Step 3: The Download (NPDI)
 With the file listings from the task sheet, the console finally downloads each file from its link in the task sheet. It then decrypts the files and sends them to their target apps on the console. For us, decryption is handled automatically by the console, and encryption by the [BOSS server](https://github.com/techlover112/BOSS/tree/dev).
 
-Now that you know how SpotPass works, we can finally move on to discussing [said server](./About the BOSS Replacement Server).
+Now that you know how SpotPass works, we can finally move on to [discussing said server](./About-the-BOSS-Replacement-Server).
