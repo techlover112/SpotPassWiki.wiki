@@ -1,1 +1,2 @@
-Coming soon!
+Enthusiasts (specifically Pretendo Network developers) have created a replacement [SpotPass server](../../../BOSS). I've tweaked it a bit. For this wiki, I will assume that you are using my version or a fork of it. Here's the basics of that replacement server. It uses gRPC to connect to a controlling computer. Once you have the server set up (as detailed in the repo), you can use the following commands:
+Still working on this
