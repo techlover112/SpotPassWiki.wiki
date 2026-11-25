@@ -88,9 +88,7 @@ Consoles automatically attempt a routine SpotPass connection whenever the HOME M
   </Priority>
 </PolicyList>
 ```
-You can see various tasks for titles like Wii U Chat and Miiverse. The task name (e.g. `olvinfo`) is chosen by the game developer and identifies the task. The **Title ID** (TID) identifies the application that the task is for. A list of TIDs can be found along the [App IDs](./App IDs). Speaking of which, the **App ID** (AID) is basically just a different TID for use with SpotPass. Finally, the **priority** tells the console how often to check the task for new information.
-> Note that the following information is believed to be correct, however, it has not yet been fully verified:  
-> The console will probe tasks with the `EXPEDITE` priority both when fully booted and in Standby/Sleep Mode. Tasks with the `NORMAL` priority are only pulled when the console is on, and tasks with the `STOPPED` priority are never pulled, unless an app does so directly without checking the NPPL policy list.
+You can see various tasks for titles like Wii U Chat and Miiverse. The task name (e.g. `olvinfo`) is chosen by the game developer and identifies the task. The **Title ID** (TID) identifies the application that the task is for. A list of TIDs can be found along the [App IDs](./App IDs). Speaking of which, the **App ID** (AID) is basically just a different TID for use with SpotPass. Finally, the **priority** tells the console how often to check the task for new information.The console will probe tasks with the `EXPEDITE` priority both when fully booted and in Standby/Sleep Mode. Tasks with the `MEDIUM` priority are only pulled when the console is on, and tasks with the `STOPPED` priority are never pulled, unless an app does so directly without checking the NPPL policy list.
 
 ## Step 2: The Task Sheet (NPTS)
 Once the console knows which tasks to check, it fetches the **task sheet** for each task. This task sheet lists the available files for download. Here is what [Nintendo's wood1 task sheet](https://npts.app.nintendo.net/p01/tasksheet/1/07E3nY6lAwlwrQRo/woodBGM?c=US&l=en) looks like:
